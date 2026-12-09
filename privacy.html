@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — My AI DJ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<h1>Privacy Policy</h1>
+<p class="mut">My AI DJ · last updated 9 December 2026</p>
+<nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+
+<h2>1. Who uses this app</h2>
+<p>My AI DJ is a personal, non-commercial project with a single user: its developer. It is not offered to the public,
+has no sign-up, and does not collect data from anyone else.</p>
+
+<h2>2. Google / YouTube data the app accesses</h2>
+<p>When the owner signs in with Google, the app requests the YouTube scope
+(<code>https://www.googleapis.com/auth/youtube</code>) and uses the YouTube Data API to:</p>
+<ul>
+<li>read the owner's channel name (to confirm the connection),</li>
+<li>create private playlists named “My AI DJ · …” and add songs to them,</li>
+<li>search for videos of songs it recommends.</li>
+</ul>
+<p>It does <b>not</b> read, change or delete playlists it did not create, upload videos, post or read comments,
+read subscriptions, or access any other Google service.</p>
+
+<h2>3. What is stored, and where</h2>
+<ul>
+<li>All data is stored <b>only on the owner's own computer</b>. There is no server, cloud database or public website
+operated by this app (this policy page is static and collects nothing).</li>
+<li>The Google OAuth token is stored locally in a file only the owner's computer can read. Passwords are never seen or
+stored — sign-in happens on Google's own page.</li>
+<li>YouTube API results (video IDs found by search, and the list of playlists/items the app created) are kept locally and
+search results are deleted after at most <b>30 days</b>, as required by the YouTube API Services policies.</li>
+<li>The owner's own listening history (from his Google Takeout export and a local browser extension) is processed
+locally to learn his taste. It is never uploaded or shared.</li>
+</ul>
+
+<h2>4. Sharing</h2>
+<p>Google/YouTube user data is <b>not</b> sold, shared, transferred or disclosed to anyone, and is not used for
+advertising. To find new music, the app sends only <b>artist and song names or public music identifiers</b> (never
+listening history, account data or YouTube data) to the open music databases
+<a href="https://listenbrainz.org">ListenBrainz</a>, <a href="https://musicbrainz.org">MusicBrainz</a> and
+<a href="https://www.wikidata.org">Wikidata</a>.</p>
+<p>The app's use and transfer of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements.</p>
+
+<h2>5. Control, revocation and deletion</h2>
+<ul>
+<li>Access can be revoked at any time from
+<a href="https://security.google.com/settings/security/permissions">Google Account → Security → Third-party access</a>,
+or locally with <code>python -m app.youtube --forget</code>, which revokes the token and deletes local YouTube data.</li>
+<li>If access is revoked or can no longer be verified, locally stored YouTube API data is deleted within 30 days.</li>
+<li>Playlists created in the owner's YouTube account remain there until the owner deletes them in YouTube.</li>
+</ul>
+
+<h2>6. YouTube and Google terms</h2>
+<p>This app uses YouTube API Services. See the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>
+and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>7. Contact</h2>
+<p>Questions about this policy: open an issue on the project's GitHub repository (<a id="gh" href="#">GitHub</a>).</p>
+
+<div class="lang" dir="rtl" lang="ar">
+<h2>ملخص بالعربي</h2>
+<ul>
+<li>مستخدم واحد فقط (المطوّر). كل البيانات على جهازه، وما فيه سيرفر ولا لوحة عامة.</li>
+<li>صلاحية YouTube تُستخدم لإنشاء قوائم <b>خاصة</b> وإضافة أغاني لها والبحث عن أغاني — ولا يلمس أي قائمة ما أنشأها.</li>
+<li>ما ينشارك أي شي من بيانات جوجل/يوتيوب مع أي جهة. لخدمات الموسيقى المفتوحة ينرسل أسماء فنانين وأغاني فقط.</li>
+<li>نتائج يوتيوب تنحذف خلال 30 يوم. وتقدر تلغي الصلاحية أي وقت من إعدادات حساب جوجل.</li>
+</ul>
+</div>
+<footer><a href="./">My AI DJ</a></footer>
+</main>
+<script>var u=location.hostname.split(".")[0];if(location.hostname.endsWith("github.io"))document.getElementById("gh").href="https://github.com/"+u+"/"+location.hostname+"/issues";</script>
+</body></html>

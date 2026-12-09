@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My AI DJ — personal music recommender</title>
+<meta name="description" content="My AI DJ is a personal, non-commercial music recommender that runs on its owner's own computer.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<h1>My <span>AI</span> DJ</h1>
+<p class="mut">A personal, non-commercial music recommender · single user · runs on the owner's own computer</p>
+<nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+
+<div class="card">
+<p><b>What it is.</b> My AI DJ is a private hobby project used by one person (its developer). It learns the owner's
+music taste from his own listening history and suggests songs that fit his mood.</p>
+<p><b>What it does with YouTube.</b> With the owner's permission (Google OAuth), it uses the official
+<a href="https://developers.google.com/youtube/v3">YouTube Data API</a> to:</p>
+<ul>
+<li>create <b>private</b> playlists named “My AI DJ · …” in the owner's own YouTube account,</li>
+<li>add recommended songs to those playlists so they can be played in YouTube Music,</li>
+<li>search YouTube for a song the owner has not heard yet, to find its video.</li>
+</ul>
+<p>It only modifies playlists that it created itself. It never edits, deletes or reads the owner's other playlists,
+never uploads videos, never posts comments, and never accesses anyone else's data.</p>
+<p><b>Where it runs.</b> The software and all of its data stay on the owner's computer. There is no public website,
+no public dashboard and no other users. This page exists only to describe the project.</p>
+</div>
+
+<p>This project uses YouTube API Services. By using it you agree to the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
+See the <a href="privacy.html">Privacy Policy</a> for how data is handled.</p>
+
+<div class="lang" dir="rtl" lang="ar">
+<h2>بالعربي</h2>
+<p><b>My AI DJ</b> مشروع شخصي غير تجاري لمستخدم واحد (المطوّر نفسه). يتعلم ذوقه الموسيقي من سجل استماعه
+ويقترح أغاني تناسب مزاجه. بموافقته عبر Google OAuth يستخدم YouTube Data API الرسمي لإنشاء قوائم
+<b>خاصة</b> في حسابه وإضافة التوصيات لها، ولا يعدّل إلا القوائم اللي أنشأها هو. البرنامج وكل بياناته على جهاز صاحبه فقط،
+وما فيه لوحة تحكم عامة ولا مستخدمين آخرين.</p>
+</div>
+
+<footer>My AI DJ · personal project · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a>
+ · Contact: <a id="gh" href="#">GitHub</a></footer>
+</main>
+<script>/* رابط التواصل = حساب GitHub صاحب الصفحة (بدون نشر إيميل) */
+var u=location.hostname.split(".")[0];if(location.hostname.endsWith("github.io"))document.getElementById("gh").href="https://github.com/"+u;</script>
+</body></html>
